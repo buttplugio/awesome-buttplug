@@ -19,7 +19,7 @@ summary: "Connect toys to your VRChat avatar via OSC, with Buttplug built in and
 readme_bullets:
   - "Free, open source, repo at https://github.com/SutekhVRC/Hedon. Paid [Pro version](https://hedon.sutekh.gay/pricing/) adds extra features."
   - "Releases for Windows and Linux (AppImage, deb, rpm)."
-  - "VRC support via OSC with Buttplug built in, or connect through Intiface Central."
+  - "VRChat support via OSC with Buttplug built in, or connect through Intiface Central."
   - "Supports SPS, TPS and custom avatar parameters, with per-motor tuning and a panic stop."
 order: 4
 added: "2022-07-02"
