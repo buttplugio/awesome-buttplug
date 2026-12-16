@@ -1456,12 +1456,11 @@ directly](https://discuss.buttplug.io/t/buttplug-io-apps-games-support-request-l
   - Closed source, paid, [available on booth](https://guetan.booth.pm/items/6903803)
   - Windows 10+ only
   - Provides control UI other people can use to control haptics on your av
-- [VibeCheck](https://github.com/SutekhVRC/VibeCheck)
-  - Free, open source, repo at https://github.com/SutekhVRC/VibeCheck
-  - Releases for Windows 10+ and Linux (deb,rpm,appimage).
-  - VRC support via OSC for Buttplug.
-  - Supports Bluetooth LE & Lovense Dongle toys with the following systems: SPS, TPS, Custom parameter inputs (Float&Bool). Including various mode processors to change the behavior of input.
-  - For a full list of features see the wiki: https://github.com/SutekhVRC/VibeCheck/wiki
+- [Hedon](https://hedon.sutekh.gay) (formerly VibeCheck)
+  - Free, open source, repo at https://github.com/SutekhVRC/Hedon. Paid [Pro version](https://hedon.sutekh.gay/pricing/) adds extra features.
+  - Releases for Windows and Linux (AppImage, deb, rpm).
+  - VRC support via OSC with Buttplug built in, or connect through Intiface Central.
+  - Supports SPS, TPS and custom avatar parameters, with per-motor tuning and a panic stop.
 - [OSC_D10](https://github.com/D10X1D0/OSC_D10)
   - Free, open source, repo at https://github.com/D10X1D0/OSC_D10
   - Windows 10+ only
