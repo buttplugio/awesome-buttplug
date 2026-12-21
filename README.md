@@ -569,6 +569,10 @@ directly](https://discuss.buttplug.io/t/buttplug-io-apps-games-support-request-l
   - Free, closed source, available at https://uwuplayer.com; some stats features are optional supporter perks
   - Windows 10+ and Android 8+; devices connect through [Intiface Central](https://intiface.com/central) among other options
   - Funscript video player with an Intiface Central (Buttplug protocol) connection among its device options
+- [Peakron](https://peakron.net)
+  - Free with optional [paid subscriptions](https://peakron.net/plans)
+  - Windows, macOS and Linux
+  - Generates and edits multi-axis funscripts and syncs video playback with devices via built-in Buttplug or Intiface Central.
 - [ScriptHub](https://github.com/WeakMapUser/Scripthub)
   - Free, closed source, with the author stating an intent to open source once stable
   - Windows (serves a web interface to any browser on your network, via [Intiface Central](https://intiface.com/central))
