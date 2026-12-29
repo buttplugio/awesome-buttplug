@@ -589,6 +589,10 @@ directly](https://discuss.buttplug.io/t/buttplug-io-apps-games-support-request-l
   - Free, open source (MIT), repo at https://github.com/rasuto404/BooruController
   - macOS on Apple silicon (M1 or later); connects via [Intiface Central](https://intiface.com/central) or direct Bluetooth through the Rust Buttplug library
   - Plays local photos, videos and GIFs or booru slideshows (Gelbooru, e621, Rule34.xxx, Yande.re) with funscript playback, motion-reactive output and per-device intensity limits
+- [NeverStop](https://getneverstop.com)
+  - Paid, closed source (available via [itch.io](https://neverstopdev.itch.io/neverstop) or [Patreon](https://www.patreon.com/cw/NeverStopDev), with a free demo), site at https://getneverstop.com
+  - Windows, Linux and Android; requires [Intiface Central](https://intiface.com/central) for haptics
+  - Early-access auto slideshow, hypno and PMV creation tool with built-in haptic sync that vibrates or strokes on each slide
 - [ScriptHub](https://github.com/WeakMapUser/Scripthub)
   - Free, closed source, with the author stating an intent to open source once stable
   - Windows (serves a web interface to any browser on your network, via [Intiface Central](https://intiface.com/central))
