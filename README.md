@@ -902,6 +902,10 @@ directly](https://discuss.buttplug.io/t/buttplug-io-apps-games-support-request-l
   - Paid, available at [DLsite](https://www.dlsite.com/maniax/work/=/product_id/RJ01618167.html)
   - Windows 10/11, desktop or SteamVR; connects via [Intiface Central](https://intiface.com/central) or directly to The Handy
   - Training game by EatTheMeat, playable on desktop or in SteamVR, that works with The Handy and any toy Intiface supports
+- [Brink](https://brinkplay.com)
+  - Free (no ads), available on [Google Play](https://play.google.com/store/apps/details?id=com.qrstudio.brink) and the [App Store](https://apps.apple.com/app/id6831241724)
+  - Android and iOS; connects directly to Lovense over Bluetooth, and to other brands via [Intiface Central](https://intiface.com/central) ([setup guide](https://brinkplay.com/intiface))
+  - Mobile edging game where intensity ramps up between marked edges toward a fixed, random or partner-controlled ending, driving vibration, rotation, thrusting and constriction across multiple toys
 - [Summoner](https://machimo.app)
   - Free, closed source
   - Web based (Cross platform, requires [Intiface Central](https://intiface.com/central) for non-Handy devices)
