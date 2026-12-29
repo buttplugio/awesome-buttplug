@@ -454,6 +454,10 @@ directly](https://discuss.buttplug.io/t/buttplug-io-apps-games-support-request-l
   - Free, closed source, available at https://sidexquest.online/
   - Windows 10/11 (guests in shared sessions can join from any browser); supports [Intiface Central](https://intiface.com/central) and XToys
   - Turns in-game events (League of Legends, CS2, Overwatch, Dead by Daylight, Minecraft), Steam achievements and Twitch channel points, Bits and chat commands into toy actions, with per-moment toy routing and safety limits
+- [Waifu Companion](https://waifustuff.net/en/)
+  - Free with local AI or your own cloud API key; optional cloud credits and early access via Patreon, available at https://waifustuff.net/en/
+  - Windows desktop with optional Android companion app; requires [Intiface Central](https://intiface.com/central)
+  - AI character chat and group roleplay where up to three devices can be assigned to characters who pass control between one another with your permission
 - [BridgeWeaver](https://addons.mozilla.org/en-US/firefox/addon/bridgeweaver/)
   - Free
   - Firefox extension (Cross platform, requires [Intiface Central](https://intiface.com/central))
