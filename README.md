@@ -585,6 +585,10 @@ directly](https://discuss.buttplug.io/t/buttplug-io-apps-games-support-request-l
   - Free, open source (MIT), repo at https://github.com/steamycorner/steamytoy
   - Windows 11 64-bit (Windows 10 untested); embeds the Rust Buttplug library for direct Bluetooth without Intiface Central
   - Plays videos with funscripts on vibrators and strokers, generates scripts from audio or optional local AI, and drives toys from drawn patterns or system audio
+- [BooruController](https://github.com/rasuto404/BooruController)
+  - Free, open source (MIT), repo at https://github.com/rasuto404/BooruController
+  - macOS on Apple silicon (M1 or later); connects via [Intiface Central](https://intiface.com/central) or direct Bluetooth through the Rust Buttplug library
+  - Plays local photos, videos and GIFs or booru slideshows (Gelbooru, e621, Rule34.xxx, Yande.re) with funscript playback, motion-reactive output and per-device intensity limits
 - [ScriptHub](https://github.com/WeakMapUser/Scripthub)
   - Free, closed source, with the author stating an intent to open source once stable
   - Windows (serves a web interface to any browser on your network, via [Intiface Central](https://intiface.com/central))
