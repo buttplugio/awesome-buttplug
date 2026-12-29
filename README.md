@@ -649,6 +649,10 @@ directly](https://discuss.buttplug.io/t/buttplug-io-apps-games-support-request-l
   - Web and desktop (Cross platform, via buttplug.io alongside Lovense, We-Vibe, DG-LAB Coyote and OpenShock)
   - Characters adjust connected devices during conversation rather than through a separate control panel
   - Runs against local models via Ollama or LM Studio, or a cloud provider of your choosing
+- [Feel the Plot](https://feeltheplot.com)
+  - Free, closed source
+  - Web based (Chrome and Edge on desktop and Android via Web Bluetooth or [Intiface Central](https://intiface.com/central); audio-only on iOS/iPadOS)
+  - Spicy 18+ audio series with per-episode haptic patterns timed to the narration, driven locally from the browser
 - [Funscript.org](https://funscript.org)
   - Free tier available, Premium membership for playrooms, public library streaming and the creation suite
   - Web based (Cross platform, 600+ devices via [Intiface Central](https://intiface.com/central))
