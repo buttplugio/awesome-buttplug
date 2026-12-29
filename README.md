@@ -458,6 +458,10 @@ directly](https://discuss.buttplug.io/t/buttplug-io-apps-games-support-request-l
   - Free with local AI or your own cloud API key; optional cloud credits and early access via Patreon, available at https://waifustuff.net/en/
   - Windows desktop with optional Android companion app; requires [Intiface Central](https://intiface.com/central)
   - AI character chat and group roleplay where up to three devices can be assigned to characters who pass control between one another with your permission
+- [kiiroo-control](https://github.com/rachhovarth/kiiroo-control)
+  - Free, open source (MIT), repo at https://github.com/rachhovarth/kiiroo-control
+  - Local web app (tested on macOS) via direct Bluetooth/Web Bluetooth or [Intiface Central](https://intiface.com/central) (PowerBlow over Intiface requires the unmerged buttplugio/buttplug#1020 build)
+  - Unofficial control interface for Kiiroo PowerBlow and PowerShot featuring manual controls, a timeline sequencer and screen motion tracking
 - [BridgeWeaver](https://addons.mozilla.org/en-US/firefox/addon/bridgeweaver/)
   - Free
   - Firefox extension (Cross platform, requires [Intiface Central](https://intiface.com/central))
