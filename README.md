@@ -597,6 +597,10 @@ directly](https://discuss.buttplug.io/t/buttplug-io-apps-games-support-request-l
   - Paid, closed source (available via [itch.io](https://neverstopdev.itch.io/neverstop) or [Patreon](https://www.patreon.com/cw/NeverStopDev), with a free demo), site at https://getneverstop.com
   - Windows, Linux and Android; requires [Intiface Central](https://intiface.com/central) for haptics
   - Early-access auto slideshow, hypno and PMV creation tool with built-in haptic sync that vibrates or strokes on each slide
+- [Control Stroke](https://github.com/ControlStroke/releases)
+  - Paid, closed source, subscription via [Patreon](https://www.patreon.com/cw/ControlStroke) (7-day trial; funscript player stays free)
+  - 64-bit Windows 10/11 only; connects to The Handy (firmware 4+) directly over Bluetooth, other linear devices via [Intiface Central](https://intiface.com/central)
+  - Follows on-screen video motion without a funscript, generates live local AI motion patterns, and plays funscripts
 - [ScriptHub](https://github.com/WeakMapUser/Scripthub)
   - Free, closed source, with the author stating an intent to open source once stable
   - Windows (serves a web interface to any browser on your network, via [Intiface Central](https://intiface.com/central))
