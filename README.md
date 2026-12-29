@@ -1810,6 +1810,10 @@ directly](https://discuss.buttplug.io/t/buttplug-io-apps-games-support-request-l
   - Free, open source, repo at https://github.com/prndev/buttplug-venus2000
   - Uses a Raspberry Pi Pico microcontroller and MG996R servo; includes 3D-printable frame and gears
   - Hardware controller for the Venus for Men toy via the Buttplug.io protocol using a servo and microcontroller
+- [Fancypants](https://github.com/goopi34/fancypants)
+  - Free, open source (MIT), repo at https://github.com/goopi34/fancypants
+  - Adafruit Feather nRF52840 + VL53L0X firmware and 3D-printable enclosures, with Linux, Windows and Android GUI/CLI; supports embedded BLE Buttplug server or [Intiface Central](https://intiface.com/central)
+  - Wearable proximity and motion controller that maps hand distance or movement speed to multi-toy intensity and per-actuator pulse patterns
 
 ## Deprecated Projects
 
