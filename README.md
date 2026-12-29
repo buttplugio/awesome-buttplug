@@ -653,6 +653,10 @@ directly](https://discuss.buttplug.io/t/buttplug-io-apps-games-support-request-l
   - Free, closed source
   - Web based (Chrome and Edge on desktop and Android via Web Bluetooth or [Intiface Central](https://intiface.com/central); audio-only on iOS/iPadOS)
   - Spicy 18+ audio series with per-episode haptic patterns timed to the narration, driven locally from the browser
+- [Ferality](https://ferality.app)
+  - Free to listen (creators may gate individual works to Patreon patrons), closed source
+  - Web based (Chrome and Edge on desktop and Android, plus iOS/iPadOS via Bluefy; connects via Buttplug WASM Web Bluetooth, [Intiface Central](https://intiface.com/central) or Lovense API)
+  - Human-made 18+ audio platform where independent creators write, voice and compose haptic scores timed to the audio
 - [Funscript.org](https://funscript.org)
   - Free tier available, Premium membership for playrooms, public library streaming and the creation suite
   - Web based (Cross platform, 600+ devices via [Intiface Central](https://intiface.com/central))
