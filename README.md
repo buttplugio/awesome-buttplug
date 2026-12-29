@@ -1376,6 +1376,10 @@ directly](https://discuss.buttplug.io/t/buttplug-io-apps-games-support-request-l
   - Free, closed source, available via [EroScripts](https://discuss.eroscripts.com/t/ydekitt-triple-bundle-game-integration/322640)
   - Windows (connects via Wi-Fi, serial, or [Intiface Central](https://intiface.com/central); built on the CubiLink Unity plugin)
   - Multi-axis integration mod for three Ydekitt games (Tokyo Story - The Allure of the Uniform, Oppai iyashi paizuri, Chiisana Azumi) that drives real-time movement over Wi-Fi, serial, or Intiface Central
+- [BalatroGoesBzzz](https://github.com/2Grey/BalatroGoesBzzz)
+  - Free, open source (MIT), repo at https://github.com/2Grey/BalatroGoesBzzz
+  - Windows and macOS via Lovely Injector, and Android via Lovely Mobile Maker; requires [Intiface Central](https://intiface.com/central)
+  - Balatro mod turning gameplay events (scoring, discards, shop purchases, booster packs) into vibration feedback across multiple devices with per-device intensity and a localized in-game settings menu
 
 ### Counter-Strike
 
