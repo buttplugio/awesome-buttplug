@@ -450,6 +450,10 @@ directly](https://discuss.buttplug.io/t/buttplug-io-apps-games-support-request-l
   - Free, available via [EroScripts](https://discuss.eroscripts.com/t/vijisa-mirage-3-full-control-userscript-via-intiface-tampermonkey-vibrate-rotate-suction/343274)
   - Web based (Chrome with [Tampermonkey](https://www.tampermonkey.net/), requires a PC with Bluetooth and [Intiface Central](https://intiface.com/central))
   - Tampermonkey userscript that controls the VIJISA Mirage 3 (vibrate, rotate, suction) through Intiface Central, driven by control signals embedded in videos on FapTap
+- [sideQuest](https://sidexquest.online/)
+  - Free, closed source, available at https://sidexquest.online/
+  - Windows 10/11 (guests in shared sessions can join from any browser); supports [Intiface Central](https://intiface.com/central) and XToys
+  - Turns in-game events (League of Legends, CS2, Overwatch, Dead by Daylight, Minecraft), Steam achievements and Twitch channel points, Bits and chat commands into toy actions, with per-moment toy routing and safety limits
 - [BridgeWeaver](https://addons.mozilla.org/en-US/firefox/addon/bridgeweaver/)
   - Free
   - Firefox extension (Cross platform, requires [Intiface Central](https://intiface.com/central))
