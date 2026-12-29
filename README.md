@@ -581,6 +581,10 @@ directly](https://discuss.buttplug.io/t/buttplug-io-apps-games-support-request-l
   - Free with optional [paid subscriptions](https://peakron.net/plans)
   - Windows, macOS and Linux
   - Generates and edits multi-axis funscripts and syncs video playback with devices via built-in Buttplug or Intiface Central.
+- [steamytoy](https://github.com/steamycorner/steamytoy)
+  - Free, open source (MIT), repo at https://github.com/steamycorner/steamytoy
+  - Windows 11 64-bit (Windows 10 untested); embeds the Rust Buttplug library for direct Bluetooth without Intiface Central
+  - Plays videos with funscripts on vibrators and strokers, generates scripts from audio or optional local AI, and drives toys from drawn patterns or system audio
 - [ScriptHub](https://github.com/WeakMapUser/Scripthub)
   - Free, closed source, with the author stating an intent to open source once stable
   - Windows (serves a web interface to any browser on your network, via [Intiface Central](https://intiface.com/central))
